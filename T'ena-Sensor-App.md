@@ -34,4 +34,5 @@ Signing in has the following constraints:
 * Password field must not be empty and will display an error notification if entered.
 * If credentials do not exist, an error notification will be displayed.
 
+TO-DO: _Forget Password_ has not yet been implemented and will do nothing if selected.
 If sign-in is successful, user will be taken to the Home Page.
