@@ -35,4 +35,18 @@ Signing in has the following constraints:
 * If credentials do not exist, an error notification will be displayed.
 
 TO-DO: _Forget Password_ has not yet been implemented and will do nothing if selected.
+
 If sign-in is successful, user will be taken to the Home Page.
+
+# 4. Register Page
+The user will be asked to enter their desired username and a qualifying password.
+
+<img width="251" alt="Register" src="https://user-images.githubusercontent.com/52586334/211243208-f1c70df0-4aee-4aba-a5dd-9390d1e69551.png">
+
+Registering has the following constraints:
+
+* Account credentials are stored on Firebase, so an internet connection is required to register.
+* Username field must not be empty and will display an error notification if entered.
+* Password field must be at least 6 characters long and will display an error notification if fewer are entered.
+
+If register is successful, credentials will be saved on Firebase and user will be taken to the Home Page.
