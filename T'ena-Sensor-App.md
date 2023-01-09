@@ -21,3 +21,17 @@ Each of the four options will have the following effects:
 **Register with Google** - TO-DO; This option has not yet been implemented and will currently bypass the login if selected, taking the user directly to the Home Page.
 
 **Register with LinkedIn** - TO-DO; This option has not yet been implemented and will currently bypass the login if selected, taking the user directly to the Home Page.
+
+# 3. Sign-In Page
+The user will be asked to enter their existing username and password.
+
+<img width="253" alt="SignIn" src="https://user-images.githubusercontent.com/52586334/211233474-e2308a83-3cfc-4311-b810-2d79fa6ee155.png">
+
+Signing in has the following constraints:
+
+* Account credentials are stored on Firebase, so an internet connection is required to sign in.
+* Username field must not be empty and will display an error notification if entered.
+* Password field must not be empty and will display an error notification if entered.
+* If credentials do not exist, an error notification will be displayed.
+
+If sign-in is successful, user will be taken to the Home Page.
