@@ -7,3 +7,17 @@ When the user opens the app, the user will be greeted with a screen depicting th
 
 The user will not need to do anything during this time and should be taken to the next page after ~3 seconds.
 
+# 2. Sign-In Methods
+The user will be asked to sign in before using the app. They will have 4 options: _Sign In_, _Register_, _Register with Google_, and _Register with LinkedIn_.
+
+<img width="252" alt="LogInOptions" src="https://user-images.githubusercontent.com/52586334/211232943-4dec3997-3a09-40e5-ab33-38d8bb7ae3e3.png">
+
+Each of the four options will have the following effects:
+
+**Sign In** - The user will be taken to the Sign-In Page where they will be asked to enter their existing username and password.
+
+**Register** - The user will be taken to the Register Page where they will be asked to enter a new username and password.
+
+**Register with Google** - TO-DO; This option has not yet been implemented and will currently bypass the login if selected, taking the user directly to the Home Page.
+
+**Register with LinkedIn** - TO-DO; This option has not yet been implemented and will currently bypass the login if selected, taking the user directly to the Home Page.
