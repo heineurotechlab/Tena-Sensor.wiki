@@ -93,3 +93,12 @@ If the sensor is moved during calibration, the user will be asked to retry that 
 After calibration is complete, the user will be taken back to the Home Page.
 
 The user can perform this process again if they are still experiencing inertial drift. They must simply select _Calibrate Sensor_ on the Home Page to return to this page and perform calibration again.
+
+# 8 Sensor Exercises
+The user will be presented with a set of exercises they shall perform. The exercises can be completed in any order.
+
+The exercises that must be completed are _Block Placing_, _Finger To Nose_, _Cup Drinking_, and _Rod Placing_.
+
+<p align="center"><img width="251" alt="SelectExercise" src="https://user-images.githubusercontent.com/52586334/211460338-476b4608-8f0d-4f15-bced-ae652f1f9663.png"></p>
+
+Selecting an exercise will bring up a set of instructions on what to do, after which, the user may begin performing trials for the selected exercise.
