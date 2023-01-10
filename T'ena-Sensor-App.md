@@ -80,3 +80,16 @@ The device must be paired before it will appear on this page.
 After selecting a device, the app will attempt to establish a connection. If successful, the user will be taken back to the home page. 
 
 The device information will also be stored on the device, so that the user can connect to it directly from the home page by clicking the sensor icon. Only the most recent device selected will be saved.
+
+# 7 Sensor Calibration
+Before performing any exercises with the sensor, the user should first calibrate the sensor to eliminate any inertial drift that the sensor may be exhibiting. While this step is optional, failing to calibrate the sensor may reduce the accuracy of collected data caused by an offset in IMU values.
+
+The user will be required to keep the sensor still for a few seconds; First while the sensor is flat, then while it is on its side.
+
+<p align="center"><img width="201" alt="FirstCalibration" src="https://user-images.githubusercontent.com/52586334/211455026-8b46c194-2bd7-4568-838f-4149b67bce8e.png"> <img width="200" alt="Calibration1InProgress" src="https://user-images.githubusercontent.com/52586334/211455048-19756295-04e7-4ab2-8c5a-86e4c6c24f29.png"> <img width="200" alt="SecondCalibration" src="https://user-images.githubusercontent.com/52586334/211455062-2e6748a8-fdf5-4117-ab68-e304834a887e.png"> <img width="201" alt="Calibration2InProgress" src="https://user-images.githubusercontent.com/52586334/211455084-72ea1fd9-7118-4113-8187-eec23c468a29.png"> <img width="198" alt="CalibrationSuccessful" src="https://user-images.githubusercontent.com/52586334/211455238-35e400f7-1f9c-4be0-b821-fd81080d25dd.png"></p>
+
+If the sensor is moved during calibration, the user will be asked to retry that step.
+
+After calibration is complete, the user will be taken back to the Home Page.
+
+The user can perform this process again if they are still experiencing inertial drift. They must simply select _Calibrate Sensor_ on the Home Page to return to this page and perform calibration again.
