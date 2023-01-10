@@ -102,3 +102,14 @@ The exercises that must be completed are _Block Placing_, _Finger To Nose_, _Cup
 <p align="center"><img width="251" alt="SelectExercise" src="https://user-images.githubusercontent.com/52586334/211460338-476b4608-8f0d-4f15-bced-ae652f1f9663.png"></p>
 
 Selecting an exercise will bring up a set of instructions on what to do, after which, the user may begin performing trials for the selected exercise.
+
+# 9 Performing the Trials
+The user will need to perform 5 trials for the exercise they selected in the Sensor Exercises page.
+
+First, the user will be required to keep their hand steady for 3 seconds before they will perform the exercise. 
+
+After the timer is complete, the user can perform the exercise as described in the instructions. When the exercise is complete, the user shall select _Stop Data Collection_ to end the trial.
+
+The app will display the progress that the user has made with the current exercise. The user can either select _Next Trial_ to repeat the exercise for another trial or they can return to the Exercise Selection page by selecting _Exit Exercise_.
+
+<p align="center"><img width="251" alt="ExercisePending" src="https://user-images.githubusercontent.com/52586334/211461375-868a4103-b928-41c2-b28f-a312757307fc.png"> <img width="251" alt="ExerciseInProgress" src="https://user-images.githubusercontent.com/52586334/211461891-ea43acea-97e8-4d44-8056-37aeb2a9496a.png"> <img width="251" alt="TrialComplete" src="https://user-images.githubusercontent.com/52586334/211462024-8c696f05-f017-4428-a540-de837cacfa2d.png"> <img width="251" alt="ExerciseComplete" src="https://user-images.githubusercontent.com/52586334/211461949-b1d88326-04d0-4b8a-9e1c-cea73a1f0c89.png"></p>
