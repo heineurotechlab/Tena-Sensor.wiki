@@ -113,3 +113,9 @@ After the timer is complete, the user can perform the exercise as described in t
 The app will display the progress that the user has made with the current exercise. The user can either select _Next Trial_ to repeat the exercise for another trial or they can return to the Exercise Selection page by selecting _Exit Exercise_.
 
 <p align="center"><img width="251" alt="ExercisePending" src="https://user-images.githubusercontent.com/52586334/211461375-868a4103-b928-41c2-b28f-a312757307fc.png"> <img width="251" alt="ExerciseInProgress" src="https://user-images.githubusercontent.com/52586334/211461891-ea43acea-97e8-4d44-8056-37aeb2a9496a.png"> <img width="251" alt="TrialComplete" src="https://user-images.githubusercontent.com/52586334/211462024-8c696f05-f017-4428-a540-de837cacfa2d.png"> <img width="251" alt="ExerciseComplete" src="https://user-images.githubusercontent.com/52586334/211461949-b1d88326-04d0-4b8a-9e1c-cea73a1f0c89.png"></p>
+
+Trial data will be sent to Amazon Web Services (AWS) where it will be processed (Lambda) then stored (S3 for raw data and RDS for extracted results). Nevertheless, data will also be stored to the device's local storage, so the user is not required to have an active Wi-Fi connection.
+
+After 5 trials are complete, the app will notify the user that the current exercise is complete for the day. The user will be taken back to the exercise selection page.
+
+After completing all exercises, the app will notify the user that all exercises are complete for the day. The user will be taken back to the home page.
